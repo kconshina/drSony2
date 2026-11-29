@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#2A0813" />
+<title>С днём рождения, Соня ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./styles.css?v=33" />
+</head>
+<body>
+
+<!-- ================= SVG LIBRARY ================= -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="rubyGrad" cx="34%" cy="28%" r="82%">
+      <stop offset="0%" stop-color="#ff6b8a"/>
+      <stop offset="38%" stop-color="#e60039"/>
+      <stop offset="72%" stop-color="#d90429"/>
+      <stop offset="100%" stop-color="#8a0a22"/>
+    </radialGradient>
+
+    <symbol id="ruby-heart" viewBox="0 0 200 180">
+      <path d="M100 166C74 146 24 116 24 72 24 44 46 24 71 24c15 0 25 8 29 20 4-12 14-20 29-20 25 0 47 20 47 48 0 44-50 74-76 94z" fill="url(#rubyGrad)"/>
+      <path d="M100 152C80 135 42 108 42 74c0-20 14-32 29-32 10 0 18 5 25 14" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="70" cy="46" rx="12" ry="8" fill="rgba(255,255,255,.5)" transform="rotate(-24 70 46)"/>
+    </symbol>
+
+    <radialGradient id="heartGrad" cx="34%" cy="28%" r="82%">
+      <stop offset="0%" stop-color="#ffe9f0"/>
+      <stop offset="38%" stop-color="#ff9fc4"/>
+      <stop offset="72%" stop-color="#ff4d8d"/>
+      <stop offset="100%" stop-color="#c2185b"/>
+    </radialGradient>
+
+    <filter id="neonBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="softBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <linearGradient id="neonLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0f6"/>
+      <stop offset="35%" stop-color="#ff9fc4"/>
+      <stop offset="70%" stop-color="#ff4d8d"/>
+      <stop offset="100%" stop-color="#ffd0e2"/>
+    </linearGradient>
+
+    <!-- procedural glossy 3D-like heart (pure vector, no raster) -->
+    <symbol id="sprite-heart" viewBox="0 0 200 180">
+      <path d="M100 166C74 146 24 116 24 72 24 44 46 24 71 24c15 0 25 8 29 20 4-12 14-20 29-20 25 0 47 20 47 48 0 44-50 74-76 94z" fill="url(#heartGrad)"/>
+      <path d="M100 152C80 135 42 108 42 74c0-20 14-32 29-32 10 0 18 5 25 14" fill="none" stroke="rgba(255,255,255,.38)" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="70" cy="46" rx="13" ry="9" fill="rgba(255,255,255,.55)" transform="rotate(-24 70 46)"/>
+    </symbol>
+
+    <symbol id="neon-heart" viewBox="0 0 200 180">
+      <path d="M100 166C74 146 24 116 24 72 24 44 46 24 71 24c15 0 25 8 29 20 4-12 14-20 29-20 25 0 47 20 47 48 0 44-50 74-76 94z" fill="none" stroke="#ff2f7d" stroke-width="12" opacity=".38" filter="url(#neonBlur)"/>
+      <path d="M100 166C74 146 24 116 24 72 24 44 46 24 71 24c15 0 25 8 29 20 4-12 14-20 29-20 25 0 47 20 47 48 0 44-50 74-76 94z" fill="none" stroke="url(#neonLine)" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M100 166C74 146 24 116 24 72 24 44 46 24 71 24c15 0 25 8 29 20 4-12 14-20 29-20 25 0 47 20 47 48 0 44-50 74-76 94z" fill="none" stroke="#fff6fa" stroke-width="1.4" opacity=".95"/>
+      <path d="M100 158C78 140 34 112 34 74c0-24 18-40 38-40 13 0 22 7 26 18" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-heart" viewBox="0 0 32 32">
+      <path d="M16 27C10 22 4 18 4 12a7 7 0 0112-5 7 7 0 0112 5c0 6-6 10-12 15z"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 32 32">
+      <path d="M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z"/>
+    </symbol>
+    <symbol id="icon-crown" viewBox="0 0 32 32">
+      <path d="M4 11l6 5 6-9 6 9 6-5-3 14H7L4 11z"/>
+      <path d="M8 27h16"/>
+    </symbol>
+    <symbol id="icon-infinity" viewBox="0 0 48 32">
+      <path d="M8 16c0-6 4-10 10-10 8 0 8 20 16 20 6 0 10-4 10-10s-4-10-10-10c-8 0-8 20-16 20-6 0-10-4-10-10z"/>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 32 32">
+      <rect x="4" y="7" width="24" height="21" rx="4"/>
+      <path d="M4 13h24M11 4v6M21 4v6"/>
+      <path d="M16 23c-2-2-5-3.5-5-6a2.6 2.6 0 014.5-1.6A2.6 2.6 0 0120 17c0 2.5-3 4-4 6z"/>
+    </symbol>
+    <symbol id="icon-cake" viewBox="0 0 32 32">
+      <path d="M5 27h22M6 27V17c0-1.5 1.2-2.5 2.5-2.5h15C24.8 14.5 26 15.5 26 17v10"/>
+      <path d="M6 21c2 2 4 2 6 0s4-2 6 0 4 2 6 0"/>
+      <path d="M16 14v-5M16 7c1.6-1.6 2.4-2.4 2.4-3.6a2.4 2.4 0 00-4.8 0C13.6 4.6 14.4 5.4 16 7z"/>
+    </symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24">
+      <path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/>
+    </symbol>
+    <symbol id="icon-note" viewBox="0 0 24 24">
+      <path d="M9 18V5l11-2v13"/>
+      <circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>
+    </symbol>
+    <symbol id="icon-sound" viewBox="0 0 24 24">
+      <path d="M4 9h4l5-4v14l-5-4H4z"/>
+      <path class="wave" d="M17 8.5c2 2 2 5 0 7"/>
+      <path class="wave" d="M19.5 6c3.2 3.2 3.2 8.8 0 12"/>
+      <path class="slash" d="M3 3l18 18"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= ATMOSPHERE ================= -->
+<canvas id="magic-bg-canvas" aria-hidden="true"></canvas><div class="fx" aria-hidden="true">
+  <div class="fx-bg"></div>
+  <div class="fx-glow"></div>
+  <div class="bokeh b1"></div><div class="bokeh b2"></div><div class="bokeh b3"></div>
+  <div class="bokeh b4"></div><div class="bokeh b5"></div>
+  <div id="petals" class="petals"></div>
+  <div id="dust" class="dust"></div>
+  <div id="hearts" class="hearts"></div>
+  <div class="fx-vignette"></div>
+  
+</div>
+
+<main class="deck">
+
+<!-- ============ 1. ОБЛОЖКА ============ -->
+<section class="screen splash is-active" data-s="1">
+  <div class="sound-ctl" aria-label="Управление звуком">
+    <button class="ctl" type="button" aria-label="Музыка" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-note"/></svg>
+    </button>
+    <button class="ctl" type="button" aria-label="Звук" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sound"/></svg>
+    </button>
+  </div>
+
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f3" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <h1 class="hero-title splash-title">Для самого<br>особенного человека<br>в моей жизни <span class="pink">♡</span></h1>
+
+  <div class="hero-stage splash-heart">
+    <span class="hero-glow" aria-hidden="true"></span>
+    <div class="hero-3d" id="hero-3d" aria-hidden="true">
+      <canvas id="hero-canvas"></canvas>
+      <div class="hero-3d-fallback" aria-hidden="true"></div>
+    </div>
+    <span class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+  </div>
+
+  <button class="pill pill-solid pill-glow splash-btn" id="open-surprise" type="button">Открыть мой сюрприз <span class="pink">♡</span></button>
+
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 2. ПОЗДРАВЛЕНИЕ ============ -->
+<section class="screen greeting" data-s="2">
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f3" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <span class="crown-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><use href="#icon-crown"/></svg></span>
+  <h2 class="hero-title greeting-title">С днём рождения,<br>моя любимая! <span class="pink">♡</span></h2>
+  <p class="sans muted greeting-sub">Ты — моё счастье, моя радость, моя любовь.<br>Спасибо, что ты есть <span class="pink">♡</span></p>
+  <button class="pill pill-solid pill-glow next-step" type="button">У меня для тебя кое-что есть <span class="pink">♡</span></button>
+
+  <div class="stage-3d mini-letter" id="greet-3d" aria-hidden="true"><canvas></canvas></div>
+
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 3. ГАЛЕРЕЯ ============ -->
+<section class="screen gallery" data-s="3">
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f3" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <h2 class="section-title">Наша фотогалерея <span class="pink">♡</span></h2>
+  <p class="sans muted gallery-sub">Самые счастливые моменты вместе...</p>
+  <button class="square-btn full" type="button" aria-label="На весь экран" aria-pressed="false">⤢</button>
+
+  <div class="gallery-wrap">
+    <button class="nav nav-l" type="button" aria-label="Предыдущее фото">‹</button>
+    <figure class="polaroid" id="polaroid">
+      <div class="photo-shell">
+        <div class="gallery-img p1" id="gallery-photo" role="img" aria-label="Наша 3D-галерея">
+          <div class="stage-3d" id="gallery-3d" aria-hidden="true"><canvas></canvas></div>
+        </div>
+        <span class="photo-shine" aria-hidden="true"></span>
+        <div class="cap" id="gallery-caption">Ты и я <span class="pink">♡</span></div>
+      </div>
+    </figure>
+    <button class="nav nav-r" type="button" aria-label="Следующее фото">›</button>
+  </div>
+
+  <div class="dots" id="gallery-dots" role="group" aria-label="Фотографии">
+    <button class="dot on" type="button" aria-label="Фото 1"></button>
+    <button class="dot" type="button" aria-label="Фото 2"></button>
+    <button class="dot" type="button" aria-label="Фото 3"></button>
+    <button class="dot" type="button" aria-label="Фото 4"></button>
+  </div>
+
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 4. КОМПЛИМЕНТЫ ============ -->
+<section class="screen compliments" data-s="4">
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f3" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f4" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <h2 class="section-title">Почему ты особенная? <span class="pink">♡</span></h2>
+
+  <div class="grid2">
+    <button class="card-flip" type="button" aria-pressed="false" aria-label="Твоя улыбка — открыть комплимент">
+      <span class="card-inner">
+        <span class="card-face card-front">
+          <span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#icon-heart"/></svg></span>
+          <span class="card-label">Твоя улыбка</span>
+        </span>
+        <span class="card-face card-back">
+          <span class="card-back-heart" aria-hidden="true">♡</span>
+          <span class="card-back-text">Твоя улыбка освещает даже самый хмурый день.</span>
+        </span>
+      </span>
+    </button>
+
+    <button class="card-flip" type="button" aria-pressed="false" aria-label="Твои глаза — открыть комплимент">
+      <span class="card-inner">
+        <span class="card-face card-front">
+          <span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#icon-star"/></svg></span>
+          <span class="card-label">Твои глаза</span>
+        </span>
+        <span class="card-face card-back">
+          <span class="card-back-heart" aria-hidden="true">♡</span>
+          <span class="card-back-text">В твоих глазах я нахожу свой дом.</span>
+        </span>
+      </span>
+    </button>
+
+    <button class="card-flip" type="button" aria-pressed="false" aria-label="Твой характер — открыть комплимент">
+      <span class="card-inner">
+        <span class="card-face card-front">
+          <span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#icon-crown"/></svg></span>
+          <span class="card-label">Твой характер</span>
+        </span>
+        <span class="card-face card-back">
+          <span class="card-back-heart" aria-hidden="true">♡</span>
+          <span class="card-back-text">В тебе удивительно сочетаются нежность и сила.</span>
+        </span>
+      </span>
+    </button>
+
+    <button class="card-flip" type="button" aria-pressed="false" aria-label="То, как ты делаешь меня счастливым — открыть комплимент">
+      <span class="card-inner">
+        <span class="card-face card-front">
+          <span class="ico"><svg viewBox="0 0 48 32" aria-hidden="true"><use href="#icon-infinity"/></svg></span>
+          <span class="card-label">То, как ты делаешь меня счастливым <span class="pink">♡</span></span>
+        </span>
+        <span class="card-face card-back">
+          <span class="card-back-heart" aria-hidden="true">♡</span>
+          <span class="card-back-text">Ты делаешь меня счастливым каждый день. Просто тем, что ты есть.</span>
+        </span>
+      </span>
+    </button>
+  </div>
+
+  <p class="card-hint script muted">Нажми на карточку <span class="pink">♡</span></p>
+  <button class="pill pill-glass wide next-step" type="button">И просто то, что ты есть <span class="pink">♡</span></button>
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 5. КЛИКЕР ============ -->
+<section class="screen clicker" data-s="5">
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f3" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <h2 class="hero-title title-sm clicker-title">Знаешь, сколько раз в день<br>я думаю о тебе? <span class="pink">♡</span></h2>
+
+  <div class="heart-stage clicker-heart">
+    <span class="hero-glow clicker-glow" aria-hidden="true"></span>
+    <button class="neon-heart heart-big heart-orbit-btn" type="button" aria-label="Нажми на сердце">
+      <span class="stage-3d" id="clicker-3d" aria-hidden="true"><canvas></canvas></span>
+    </button>
+  </div>
+
+  <p class="hero-title answer">Бесконечно и вечно <span class="pink">♡</span></p>
+  <p class="hint">Нажми на сердце <span class="pink">♡</span></p>
+
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 6. КОНВЕРТЫ ============ -->
+<section class="screen envelopes" data-s="6">
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <h2 class="section-title">Маленькие сюрпризы <span class="pink">♡</span></h2>
+  <p class="sans muted env-sub">Открой один из конвертов...</p>
+
+  <div class="env-stage" id="env-stage">
+    <canvas id="env-canvas" aria-hidden="true"></canvas>
+    <button class="env-hit e1" type="button" data-letter="0" aria-label="Открыть первое письмо"></button>
+    <button class="env-hit e2" type="button" data-letter="1" aria-label="Открыть второе письмо"></button>
+    <button class="env-hit e3" type="button" data-letter="2" aria-label="Открыть третье письмо"></button>
+    <button class="env-hit e4" type="button" data-letter="3" aria-label="Открыть четвёртое письмо"></button>
+    <button class="env-hit e5" type="button" data-letter="4" aria-label="Открыть пятое письмо"></button>
+  </div>
+
+  <p class="script muted fan-note">♡ Тут есть что-то особенное... ♡</p>
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 8. МИНИ-ИГРА ============ -->
+<section class="screen game-screen" data-s="8">
+  <button class="pause-btn" id="game-pause" type="button" aria-label="Пауза" aria-pressed="false">
+    <span class="pause-icon" aria-hidden="true"><i></i><i></i></span>
+  </button>
+
+  <h2 class="section-title game-title">Собери сердечки! <span class="pink">♡</span></h2>
+  <p class="sans game-sub">Нажми на сердечки, чтобы набрать как можно больше!</p>
+  <div class="score"><svg class="score-heart" viewBox="0 0 200 180" aria-hidden="true"><use href="#sprite-heart"/></svg><span id="game-score">Счёт: 0</span></div>
+
+  <div class="game-field" id="game-field" aria-label="Игровое поле">
+    <canvas id="game-canvas" aria-hidden="true"></canvas>
+    <div class="pause-overlay" id="pause-overlay" aria-hidden="true">Пауза</div>
+  </div>
+
+  <button class="pill pill-glass wide game-exit" id="game-exit" type="button">Ты просто волшебная! <span class="pink">♡</span></button>
+
+  <!-- win overlay at 10 points -->
+  <div class="game-win" id="game-win" aria-hidden="true" role="dialog" aria-label="Победа">
+    <div class="game-win-card">
+      <div class="gw-hearts" aria-hidden="true"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+      <h3 class="gw-title">Ты поймала все сердечки!</h3>
+      <p class="gw-text">Но моё сердце всё равно с самого начала выбрало только тебя, Соня <span class="pink">♡</span></p>
+      <p class="gw-f1">Новый рекорд круга! Даже Макс Ферстаппен не летит к финишу так быстро, как я к тебе. Ты забрала поул-позицию в моём сердце навсегда <span class="pink">♡</span></p>
+      <button class="pill pill-solid pill-glow" id="game-win-continue" type="button">Продолжить <span class="pink">♡</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. ТАЙМЛАЙН ============ -->
+<section class="screen timeline-screen" data-s="9">
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <h2 class="section-title">Наши особенные даты <span class="pink">♡</span></h2>
+
+  <div class="timeline">
+    <div class="tl-card">
+      <span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#icon-calendar"/></svg></span>
+      <p class="tl-label">День знакомства</p>
+      <p class="tl-date">14.02.2024</p>
+    </div>
+    <div class="tl-card">
+      <span class="ico"><svg viewBox="0 0 48 32" aria-hidden="true"><use href="#icon-infinity"/></svg></span>
+      <p class="tl-label">Начало отношений</p>
+      <p class="tl-date">14.02.2024</p>
+    </div>
+    <div class="tl-card">
+      <span class="ico"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#icon-cake"/></svg></span>
+      <p class="tl-label">Её день рождения</p>
+      <p class="tl-date tl-date-edit" contenteditable="true" role="textbox" spellcheck="false" aria-label="Её день рождения — нажмите, чтобы изменить" data-bday="1">ДД.ММ.ГГГГ</p>
+    </div>
+  </div>
+
+  <p class="script muted timeline-note">Я очень счастлив, что ты в моей жизни <span class="pink">♡</span></p>
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 10. ПРИЗНАНИЕ ============ -->
+<section class="screen confession" data-s="10">
+  <div class="floaties" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f3" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <p class="sans confession-lead">Ты делаешь мою жизнь ярче, моё сердце теплее, а мир — лучше. Спасибо тебе за твою доброту, поддержку, улыбку и любовь. Я бесконечно ценю каждый момент с тобой.</p>
+  <p class="hero-title confession-script">Я очень счастлив, что ты есть в моей жизни. С днём рождения, моя любимая! <span class="pink">♡</span></p>
+  <button class="pill pill-solid pill-glow next-step" type="button">Обнять тебя через экран <span class="pink">♡</span></button>
+</section>
+
+<!-- ============ 11. ОБЪЯТИЯ ============ -->
+<section class="screen hugs" data-s="11">
+  <div class="floaties floaties-many" aria-hidden="true">
+    <svg class="floaty f1" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f2" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f3" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f4" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+    <svg class="floaty f5" viewBox="0 0 200 180"><use href="#sprite-heart"/></svg>
+  </div>
+
+  <h2 class="hero-title hug-title">Крепко-крепко<br>обнимаю тебя! <span class="pink">♡</span></h2>
+  <div class="neon-frame">
+    <div class="stage-3d" id="hug-3d" aria-hidden="true"><canvas></canvas></div>
+  </div>
+
+  <p class="script muted hug-caption">♡ Люблю тебя ♡</p>
+  <div class="team-radio"><span class="tr-tag">TEAM RADIO • MAX</span><span class="tr-text">Simply lovely! С 18-летием, Соня — ты всегда P1 в моём сердце ♡</span></div>
+  <span class="scroll-down" role="button" tabindex="0" aria-label="Далее"><i>∨</i><i>∨</i></span>
+</section>
+
+<!-- ============ 12. ФИНАЛ ============ -->
+<section class="screen final" data-s="12">
+  <div class="final-stars" id="final-stars" aria-hidden="true"></div>
+
+  <div class="stage-3d final-heart" id="final-3d" aria-hidden="true"><canvas></canvas></div>
+  <h2 class="hero-title final-title">Спасибо, что ты есть <span class="pink">♡</span></h2>
+  <p class="script final-sign">С любовью, твой <span class="pink">♡</span></p>
+</section>
+
+</main>
+
+<!-- paged navigation: arrows + dots -->
+<nav class="page-nav" aria-label="Навигация по экранам">
+  <button class="pg" id="page-prev" type="button" aria-label="Назад">‹</button>
+  <div class="pg-dots" id="page-dots" role="group" aria-label="Экраны"></div>
+  <button class="pg" id="page-next" type="button" aria-label="Дальше">›</button>
+</nav>
+
+<!-- ============ 7. ПИСЬМО (МОДАЛЬНОЕ ОКНО) ============ -->
+<div class="letter-modal" id="letter-modal" aria-hidden="true">
+  <div class="letter-backdrop" data-close-letter></div>
+  <div class="letter-shell" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+    <button class="close-x" type="button" aria-label="Закрыть письмо" data-close-letter>×</button>
+    <div class="letter-scene">
+      <!-- back wall of the opened envelope -->
+      <div class="env-back" aria-hidden="true"></div>
+      <!-- opened triangular flap on top + tiny glossy heart at its tip -->
+      <div class="env-flap-open" aria-hidden="true"></div>
+      <span class="env-seal" aria-hidden="true"><svg viewBox="0 0 200 180"><use href="#ruby-heart"/></svg></span>
+      <!-- the letter slip, slides up from inside -->
+      <div class="letter-slip">
+        <div class="letter-paper">
+          <h3 class="script note-title" id="letter-title">Открыть, когда тебе грустно <span class="pink">♡</span></h3>
+          <p id="letter-body">Помни, что я всегда рядом. Ты сильная, красивая и особенная. <span class="pink">♡</span> Я верю в тебя!</p>
+          <span class="note-heart" aria-hidden="true">♡</span>
+        </div>
+      </div>
+      <!-- V-shaped front pocket, drawn over the lower part of the slip -->
+      <div class="env-front" aria-hidden="true"></div>
+    </div>
+    <button class="pill pill-solid pill-glow letter-thanks" type="button">Спасибо, любимый <span class="pink">♡</span></button>
+  </div>
+</div>
+
+<script src="./app.js?v=30"></script>
+<script src="./vendor/three.min.js"></script>
+<script src="./vendor/RoomEnvironment.js"></script>
+<script src="./lib3d.js?v=11"></script>
+<script src="./heart3d.js?v=9"></script>
+<script src="./blocks3d.js?v=12"></script>
+<script src="./bg-particles.js?v=3"></script>
+</body>
+</html>
